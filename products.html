@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - Mini E-Commerce</title>
+  <link rel="stylesheet" href="style.min.css">
+</head>
+<body>
+  <header>
+    <h1>Our Products</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="filters">
+    <button onclick="sortProducts('asc')">Sort by Price: Low to High</button>
+    <button onclick="sortProducts('desc')">Sort by Price: High to Low</button>
+  </section>
+
+  <section id="product-list" class="grid"></section>
+
+  <footer>
+    <p>&copy; 2025 Mini E-Commerce</p>
+  </footer>
+
+  <script src="main.min.js" defer></script>
+</body>
+</html>
